@@ -19,6 +19,19 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Discord Client Secret
+    |--------------------------------------------------------------------------
+    |
+    | Here you may specify your Discord client secret. It is only required to
+    | allow users to log in with Discord. You can find it under the "OAuth2"
+    | section of your Discord application and it should be kept private.
+    |
+    */
+
+    'client_secret' => env('DISCORD_CLIENT_SECRET'),
+
+    /*
+    |--------------------------------------------------------------------------
     | Gateway Intents
     |--------------------------------------------------------------------------
     |
@@ -63,6 +76,7 @@ return [
         'loadAllMembers' => true,
         'storeMessages' => false,
         'retrieveBans' => false,
+        'disableVoiceClient' => true,
     ],
 
     /*
@@ -74,9 +88,8 @@ return [
     | requests from the bot at the specified address/port. This can be useful
     | for creating a RESTful API for your bot.
     |
-    | The HTTP server is automatically started when a `routes.php` file is
-    | present and contains valid routes. You can override this behavior by
-    | setting this option to `false`.
+    | The HTTP server is automatically started when your bot has routes. You
+    | can override this behavior by setting this option to `false`.
     |
     */
 
