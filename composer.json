@@ -5,7 +5,7 @@
   "keywords": ["framework", "laravel", "discord"],
   "license": "MIT",
   "require": {
-    "php": "^8.2",
+    "php": "^8.3",
     "laracord/framework": "dev-next"
   },
   "require-dev": {
@@ -26,6 +26,9 @@
     ],
     "post-root-package-install": [
       "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+    ],
+    "post-create-project-cmd": [
+      "@php laracord key:generate --ansi"
     ]
   },
   "config": {
