@@ -47,6 +47,19 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Shards
+    |--------------------------------------------------------------------------
+    |
+    | By default, your bot runs without shards. Discord requires them once it
+    | is in 2,500 guilds. Here you may specify the number of shards to run,
+    | or use "auto" to run the number that Discord recommends.
+    |
+    */
+
+    'shards' => env('DISCORD_SHARDS'),
+
+    /*
+    |--------------------------------------------------------------------------
     | Command Prefix
     |--------------------------------------------------------------------------
     |
