@@ -6,19 +6,6 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Discord Bot Description
-    |--------------------------------------------------------------------------
-    |
-    | Here you may specify the description of your Discord bot. This will be
-    | used when the bot is mentioned in chat, or when you run the "servers"
-    | command. Change this to anything you like.
-    |
-    */
-
-    'description' => env('DISCORD_BOT_DESCRIPTION', 'The Laracord Discord Bot.'),
-
-    /*
-    |--------------------------------------------------------------------------
     | Discord Token
     |--------------------------------------------------------------------------
     |
@@ -29,6 +16,19 @@ return [
     */
 
     'token' => env('DISCORD_TOKEN', ''),
+
+    /*
+    |--------------------------------------------------------------------------
+    | Discord Client Secret
+    |--------------------------------------------------------------------------
+    |
+    | Here you may specify your Discord client secret. It is only required to
+    | allow users to log in with Discord. You can find it under the "OAuth2"
+    | section of your Discord application and it should be kept private.
+    |
+    */
+
+    'client_secret' => env('DISCORD_CLIENT_SECRET'),
 
     /*
     |--------------------------------------------------------------------------
@@ -44,6 +44,19 @@ return [
     */
 
     'intents' => Intents::getDefaultIntents() | Intents::MESSAGE_CONTENT | Intents::GUILD_MEMBERS,
+
+    /*
+    |--------------------------------------------------------------------------
+    | Shards
+    |--------------------------------------------------------------------------
+    |
+    | By default, your bot runs without shards. Discord requires them once it
+    | is in 2,500 guilds. Here you may specify the number of shards to run,
+    | or use "auto" to run the number that Discord recommends.
+    |
+    */
+
+    'shards' => env('DISCORD_SHARDS'),
 
     /*
     |--------------------------------------------------------------------------
@@ -74,6 +87,9 @@ return [
 
     'options' => [
         'loadAllMembers' => true,
+        'storeMessages' => false,
+        'retrieveBans' => false,
+        'disableVoiceClient' => true,
     ],
 
     /*
@@ -85,9 +101,8 @@ return [
     | requests from the bot at the specified address/port. This can be useful
     | for creating a RESTful API for your bot.
     |
-    | The HTTP server is automatically started when a `routes.php` file is
-    | present and contains valid routes. You can override this behavior by
-    | setting this option to `false`.
+    | The HTTP server is automatically started when your bot has routes. You
+    | can override this behavior by setting this option to `false`.
     |
     */
 
@@ -118,67 +133,6 @@ return [
     */
 
     'admins' => [
-        //
-    ],
-
-    /*
-    |--------------------------------------------------------------------------
-    | Additional Commands
-    |--------------------------------------------------------------------------
-    |
-    | Here you may specify any additional commands for the Discord bot. These
-    | commands will be loaded in addition to the commands automatically loaded
-    | in your project. By default, the Laracord-provided help command is
-    | is registered here.
-    |
-    */
-
-    'commands' => [
-        Laracord\Commands\HelpCommand::class,
-    ],
-
-    /*
-    |--------------------------------------------------------------------------
-    | Additional Context Menus
-    |--------------------------------------------------------------------------
-    |
-    | Here you may specify any additional context menus for the Discord bot.
-    | These context menus will be loaded in addition to the context menus
-    | automatically loaded in your project.
-    |
-    */
-
-    'menus' => [
-        //
-    ],
-
-    /*
-    |--------------------------------------------------------------------------
-    | Additional Services
-    |--------------------------------------------------------------------------
-    |
-    | Here you may specify any additional services to run asynchronously
-    | alongside the Discord bot. These services will be loaded in addition
-    | to the services automatically loaded from your project.
-    |
-    */
-
-    'services' => [
-        //
-    ],
-
-    /*
-    |--------------------------------------------------------------------------
-    | Additional Events
-    |--------------------------------------------------------------------------
-    |
-    | Here you may specify any additional events to listen for in your
-    | Discord bot. These events will be registered in addition to the
-    | events automatically registered from your project.
-    |
-    */
-
-    'events' => [
         //
     ],
 
