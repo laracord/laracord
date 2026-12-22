@@ -9,7 +9,7 @@
   <a href="https://packagist.org/packages/laracord/framework"><img src="https://img.shields.io/packagist/l/laracord/framework.svg?style=flat-square" alt="License" /></a>
 </p>
 
-Laracord is a [micro-framework](https://github.com/laracord/framework) providing a powerful starting point for your next [Discord](https://discord.com/developers/docs/intro) bot.
+Laracord is a [framework](https://github.com/laracord/framework) providing a powerful starting point for your next [Discord](https://discord.com/developers/docs/intro) bot.
 
 Quickly build functional, elegant bots using [Laravel](https://laravel.com/) alongside [DiscordPHP](https://github.com/discord-php/DiscordPHP).
 
@@ -21,8 +21,10 @@ Quickly build functional, elegant bots using [Laravel](https://laravel.com/) alo
 - 🚀 Instantly generate working bot [commands](https://laracord.com/docs/commands) and [event listeners](https://laracord.com/docs/events) with 0 knowledge.
 - 🧑‍💻 Automatic handling of registering/updating/unregistering application [slash commands](https://laracord.com/docs/slash-commands).
 - 🚚 Easy to use [interaction routing](https://laracord.com/docs/interactions) for persistence on message buttons and actions.
-- 👷 Generate asynchronous [services/tasks](https://laracord.com/docs/services) that run parallel to the bot.
-- 🌎 Optional [HTTP Server](https://laracord.com/docs/http-server) with native Laravel routing and [Livewire support](https://laracord.com/docs/livewire).
+- 👷 Run [tasks](https://laracord.com/docs/tasks) in the background while your bot is online.
+- 🌎 Optional [HTTP Server](https://laracord.com/docs/http-server) with native Laravel routing, [Discord login](https://laracord.com/docs/authentication), and [Livewire support](https://laracord.com/docs/livewire).
+- 📈 Built-in [shard manager](https://laracord.com/docs/sharding) for bots that are in thousands of servers.
+- 🧪 Simple [testing](https://laracord.com/docs/testing) without connecting to Discord.
 - 🔧 Fully configurable and extendable.
 - 💄 Beautiful console logging with timestamps.
 - 🔍️ Fully [documented](https://laracord.com) and maintained.
